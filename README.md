@@ -28,7 +28,7 @@ All operation views remain synchronised to the selected time window, allowing th
 
 ## Operating Setting
 
-The dashboard shows operation with 62% PV penetration, high transport demand, five EV chargers, and three HV refuellers. All operational views, summary indicators, and diagnostics use this setting and the selected time window. The results displayed in this dashboard correspond to Test3, with the random seed set to 46. Additional configuration details will be added and updated in subsequent revisions.
+The dashboard shows operation with 62% PV penetration, high transport demand, five EV chargers, and three HV refuellers. All operational views, summary indicators, and diagnostics use this setting and the selected time window. The results displayed in this dashboard correspond to Test3, with the random seed set to 42. Additional configuration details will be added and updated in subsequent revisions.
 
 ## Vehicle Scheduling Operation
 
