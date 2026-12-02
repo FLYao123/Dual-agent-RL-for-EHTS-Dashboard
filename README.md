@@ -28,7 +28,7 @@ All operation views remain synchronised to the selected time window, allowing th
 
 ## Operating Setting
 
-The dashboard shows operation with 62% PV penetration, high transport demand, five EV chargers, and three HV refuellers. All operational views, summary indicators, and diagnostics use this setting and the selected time window.
+The dashboard shows operation with 62% PV penetration, high transport demand, five EV chargers, and three HV refuellers. All operational views, summary indicators, and diagnostics use this setting and the selected time window. The results displayed in this dashboard correspond to Test3, with the random seed set to 46. Additional configuration details will be added and updated in subsequent revisions.
 
 ## Vehicle Scheduling Operation
 
@@ -188,7 +188,7 @@ The dashboard provides several coordinated interactions:
 
 ## Primary Uses
 
-The dashboard is designed to support:
+The dashboard is designed to support EHTS site operators in assessing vehicle scheduling and energy dispatch, focusing on waiting times, infrastructure utilisation, and energy costs.
 
 - Visual exploration of station operation.
 - Inspection of EV and HV queue development.
